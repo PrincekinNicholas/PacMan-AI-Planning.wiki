@@ -46,5 +46,5 @@ the weights is updated...
 
 
 calculate the new value to choose final action:
-
+![newValue](https://gitlab.eng.unimelb.edu.au/yunxueh/comp90054-pacman/uploads/23a55308abf6c9517bf0937eb7c53991/4.png)
 
