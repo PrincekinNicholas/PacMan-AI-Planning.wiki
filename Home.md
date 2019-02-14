@@ -1,5 +1,6 @@
 This Wiki can be used as external documentation to the project.
 *  [A* search algorithm](A* search algorithm)
+[A* search algorithm](https://github.com/PrincekinNicholas/PacMan-AI-Planning/wiki/A*-search-algorithm)
 *  [Game theory](Game theory)
 *  [Approximate q function](Approximate q function)
 *  [Attacker](Attacker)
