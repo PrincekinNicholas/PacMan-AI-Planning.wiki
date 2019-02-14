@@ -18,7 +18,7 @@ In our project, we created an agent for attacking and this agent completes its o
 ![DeadEndMap](https://gitlab.eng.unimelb.edu.au/yunxueh/comp90054-pacman/uploads/842a3fab1b4d7976fc1c5966e57dee49/DeadEndMap.png)
 <i>The related Dead-End Map</i>
 ![relatedDeadEndMap](https://gitlab.eng.unimelb.edu.au/yunxueh/comp90054-pacman/uploads/453ced77b027398b4dfe5f9e02d3c1d4/DeadEndMapData.png)
-![ChasingTarget](https://gitlab.eng.unimelb.edu.au/yunxueh/comp90054-pacman/uploads/bea132f7b9bba5be5a9fd9bb5b753d65/11361539516092_.pic.jpg)
+
 <dl>
   <dt>Avoid Ghost</dt>
   <dd>If the attacker can observe an opponent ghost, we will remove the action which leads me to the ghost from the legal action list at my current position. And also we will remove the action which leads me going to dead end if I am currently avoiding ghost<br/></dd>
@@ -34,3 +34,5 @@ If the agent can observe the opponent ghost, the Pacman is automatically transfe
 
 </dl>
 ![ChasingTarget](https://gitlab.eng.unimelb.edu.au/yunxueh/comp90054-pacman/uploads/bea132f7b9bba5be5a9fd9bb5b753d65/11361539516092_.pic.jpg)
+<dl>
+</dl>
