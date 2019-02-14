@@ -41,10 +41,10 @@ the weight for each feature:<br/>
 
 <br/><br/><br/>
 the weights is updated...
-![](https://gitlab.eng.unimelb.edu.au/yunxueh/comp90054-pacman/uploads/686a11c284a4f66a68b47fcbaf5ecb7c/3.png)
+![updatedWeight](https://gitlab.eng.unimelb.edu.au/yunxueh/comp90054-pacman/uploads/686a11c284a4f66a68b47fcbaf5ecb7c/3.png)
 <br/><br/><br/>
 
 
 calculate the new value to choose final action:
-![4](file:///C:/Users/linia/Desktop/4.png)
+
 
