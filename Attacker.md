@@ -1,4 +1,4 @@
-## Introduction
+![](file:///C:/Users/linia/Desktop/DeadEndMap.png)## Introduction
 
 In our project, we created an agent for attacking and this agent completes its offensive tasks. It will automatically find the optimal path to the task point through the A* algorithm. At the same time, the attacker agent will change its target in some cases.
 
