@@ -41,7 +41,7 @@ the weight for each feature:<br/>
 
 <br/><br/><br/>
 the weights is updated...
-![updatedWeights](file:///C:/Users/linia/Desktop/1.png)
+![](https://gitlab.eng.unimelb.edu.au/yunxueh/comp90054-pacman/uploads/686a11c284a4f66a68b47fcbaf5ecb7c/3.png)
 <br/><br/><br/>
 
 
