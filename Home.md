@@ -9,3 +9,12 @@ This Wiki can be used as external documentation to the project.
 ## Youtube Presentation
 
 * [Link: Presentation website](https://youtu.be/tE8Pi4dDn7E)
+
+## Team Name
+✨Star✨ Guardian
+
+## Team Members
+
+*  Nian Li - nianl@student.unimelb.edu.au 
+*  Yunxue Hu - yunxueh@student.unimelb.edu.au 
+*  Xiangchen Yan - xiangcheny@student.unimelb.edu.au
