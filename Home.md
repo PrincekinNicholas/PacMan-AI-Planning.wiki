@@ -4,7 +4,7 @@ This Wiki can be used as external documentation to the project.
 *  [Game Theory](https://github.com/PrincekinNicholas/PacMan-AI-Planning/wiki/Game-Theory)
 *  [Attacker](https://github.com/PrincekinNicholas/PacMan-AI-Planning/wiki/Attacker)
 *  [Defender](https://github.com/PrincekinNicholas/PacMan-AI-Planning/wiki/Defender)
-*  [https://github.com/PrincekinNicholas/PacMan-AI-Planning/wiki/Further-improvement](Further Improvement)
+*  [Further Improvement](https://github.com/PrincekinNicholas/PacMan-AI-Planning/wiki/Further-improvement)
 
 ## Youtube Presentation
 
