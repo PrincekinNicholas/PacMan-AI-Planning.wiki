@@ -33,4 +33,4 @@ If the agent can observe the opponent ghost, the Pacman is automatically transfe
 </dd>
 
 </dl>
-![](https://gitlab.eng.unimelb.edu.au/yunxueh/comp90054-pacman/uploads/bea132f7b9bba5be5a9fd9bb5b753d65/11361539516092_.pic.jpg)
+![ChasingTarget](https://gitlab.eng.unimelb.edu.au/yunxueh/comp90054-pacman/uploads/bea132f7b9bba5be5a9fd9bb5b753d65/11361539516092_.pic.jpg)
