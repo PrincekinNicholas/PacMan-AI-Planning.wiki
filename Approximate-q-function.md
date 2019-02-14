@@ -46,5 +46,5 @@ the weights is updated...
 
 
 calculate the new value to choose final action:
-![newValue](file:///C:/Users/linia/Desktop/4.png)
+![4](file:///C:/Users/linia/Desktop/4.png)
 
